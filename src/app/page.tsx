@@ -1,13 +1,13 @@
 import SmoothScroll from '@/components/shared/SmoothScroll'
-import HairdressNav from '@/components/barber/HairdressNav'
-import HairdressHero from '@/components/barber/HairdressHero'
-import HairdressReel from '@/components/barber/HairdressReel'
-import HairdressServices from '@/components/barber/HairdressServices'
-import HairdressBeforeAfter from '@/components/barber/HairdressBeforeAfter'
-import HairdressGallery from '@/components/barber/HairdressGallery'
-import HairdressTestimonials from '@/components/barber/HairdressTestimonials'
-import HairdressBooking from '@/components/barber/HairdressBooking'
-import HairdressFooter from '@/components/barber/HairdressFooter'
+import HairdressNav from '@/components/hairdress/HairdressNav'
+import HairdressHero from '@/components/hairdress/HairdressHero'
+import HairdressReel from '@/components/hairdress/HairdressReel'
+import HairdressServices from '@/components/hairdress/HairdressServices'
+import HairdressBeforeAfter from '@/components/hairdress/HairdressBeforeAfter'
+import HairdressGallery from '@/components/hairdress/HairdressGallery'
+import HairdressTestimonials from '@/components/hairdress/HairdressTestimonials'
+import HairdressBooking from '@/components/hairdress/HairdressBooking'
+import HairdressFooter from '@/components/hairdress/HairdressFooter'
 
 export default function SiadStudiosPage() {
   return (
