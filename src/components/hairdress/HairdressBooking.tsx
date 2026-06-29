@@ -12,6 +12,12 @@ export default function HairdressBooking() {
   const [date, setDate] = useState('')
   const [focused, setFocused] = useState<string | null>(null)
 
+  const formatDate = (d: string) => {
+    if (!d) return ''
+    const dt = new Date(d + 'T12:00:00')
+    return dt.toLocaleDateString('es-CO', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+  }
+
   const inp = (f: string): React.CSSProperties => ({
     fontFamily: 'var(--font-heading)',
     fontWeight: 400,
@@ -75,7 +81,7 @@ export default function HairdressBooking() {
           </div>
 
           <a
-            href={`https://wa.me/573002724118?text=${encodeURIComponent(`Hola, soy ${name || '...'}${service ? `, quiero el servicio de ${service}` : ''}${date ? `, para el día ${date}` : ''}.`)}`}
+            href={`https://wa.me/573002724118?text=${encodeURIComponent(`Hola, soy ${name || '...'}${service ? `, quiero el servicio de ${service}` : ', quiero agendar una cita'}${date ? `, para el ${formatDate(date)}` : ''}.`)}`}
             target="_blank" rel="noopener noreferrer"
             style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', padding: '16px 32px', background: '#1C0F08', color: '#FAFAF8', fontFamily: 'var(--font-heading)', fontWeight: 600, fontSize: '0.72rem', letterSpacing: '0.12em', textTransform: 'uppercase', transition: 'background 0.2s', borderRadius: '100px' }}
             onMouseEnter={e => (e.currentTarget.style.background = '#3A2010')}
